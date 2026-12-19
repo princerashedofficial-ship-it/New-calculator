@@ -1,17 +1,22 @@
+# New Calculator
+
 Android Calculator App with Kotlin + Jetpack Compose
 
-Features:
+## Features
 - Basic operations: +, -, *, /, %
 - Clear (C) and Delete (←) functions
 - Decimal point support
 - Dark theme UI with Material3 components
 
-Project Structure:
-- MainActivity.kt - Entry point
-- Calculator composable with UI
-- Number buttons (0-9)
-- Operation buttons
-- Control buttons (Clear, Delete, Decimal)
-- Equal button
+## Project Structure
+- MainActivity.kt - App entry point with Jetpack Compose
+- CalculatorCompose.kt - Full calculator UI with state management
+- CalculatorViewModel.kt - ViewModel with calculation logic
+- build.gradle.kts - Dependencies and configuration
+- colors.xml, themes.xml - Dark theme resources
 
-Built with modern Android development practices.
+## Screenshot
+Calculator with dark theme, number buttons, operation buttons, and display
+
+## Building
+See TERMUX_BUILD.md for APK build instructions
