@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme colors -->
+    <color name="calculator_bg">#121212</color>
+    <color name="calculator_display_bg">#1F1F1F</color>
+    <color name="calculator_button_bg">#333333</color>
+    <color name="calculator_operator_bg">#FF6B6B</color>
+    <color name="calculator_primary_bg">#33A9FF</color>
+    <color name="calculator_text" />
+    <color name="calculator_text_on_light" />
+</resources>

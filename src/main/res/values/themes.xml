@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NewCalculator" parent="Theme.Material3.Day.NoActionBar">
+        <item name="android:windowBackground">@color/calculator_bg</item>
+        <item name="colorPrimary">@color/calculator_primary_bg</item>
+        <item name="colorOnPrimary">@color/calculator_text_on_light</item>
+        <item name="colorSurface">@color/calculator_bg</item>
+        <item name="colorOnSurface">@color/calculator_text</item>
+    </style>
+</resources>
