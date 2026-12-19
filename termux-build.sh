@@ -2,8 +2,17 @@
 export JAVA_OPTS="-Xms512m -Xmx1g"
 export GRADLE_USER_HOME="$(pwd)/.gradle"
 
-if [ -z "$JAVA_HOME" ] && [ -x "${PWD}/jdk/bin/java" ]; then
-  export JAVA_HOME="${PWD}/jdk"
+# Auto-detect Android SDK in Termux
+if [ -d "$HOME/../usr/share/android-sdk" ]; then
+  export ANDROID_HOME="$HOME/../usr/share/android-sdk"
+elif [ -d "/data/data/com.termux/files/usr/share/android-sdk" ]; then
+  export ANDROID_HOME="/data/data/com.termux/files/usr/share/android-sdk"
+fi
+
+if [ ! -z "$ANDROID_HOME" ]; then
+  echo "sdk.dir=$ANDROID_HOME" > local.properties
+elif [ -d "$HOME/android-sdk" ]; then
+  echo "sdk.dir=$HOME/android-sdk" > local.properties
 fi
 
 if [ -f "./gradlew" ]; then
